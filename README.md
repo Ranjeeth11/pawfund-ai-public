@@ -14,7 +14,9 @@ Open the [public Kaggle notebook](https://www.kaggle.com/code/ranjeethnarayanasa
 
 ## Run and test the application
 
-Requires Node.js 24+ and npm. From `web/` run `npm ci`, `npm test`, `npm run build`, then `npm run preview`. This source-only build supports manual photo selection and accepts a separately obtained exact approved ONNX artifact. Model bytes are not part of this source snapshot. See `web/licenses/MODEL_NOTICE.txt` for checksum and provenance. With a permitted local model file, `npm run stage:demo -- --model /path/to/model.onnx` creates a separate static bundle (not a deployment). Never upload competition records or images. The model is made available only with attribution and organizer permission.
+The `docs/` directory is the prebuilt static browser demo, including the exact released model and runtime. Serve it through a local HTTP server for offline testing. All campaign operations and inference stay in the browser; no real transactions.
+
+Requires Node.js 24+ and npm. From `web/` run `npm ci`, `npm test`, `npm run build`, then `npm run preview`. This source-only build supports manual photo selection and accepts a separately obtained exact approved ONNX artifact. The runnable static demo is in `docs/`; its attributed derived model is in `docs/models/` and may be obtained separately for local source builds. See `web/licenses/MODEL_NOTICE.txt` for checksum and provenance. With a permitted local model file, `npm run stage:demo -- --model /path/to/model.onnx` creates a separate static bundle (not a deployment). Never upload competition records or images. The model is made available only with attribution and organizer permission.
 
 Python synthetic tests: `python -m pip install -e '.[dev]'` then `python -m pytest`, `python -m ruff check .`, and `python -m ruff format --check .`. These tests do not download competition data.
 

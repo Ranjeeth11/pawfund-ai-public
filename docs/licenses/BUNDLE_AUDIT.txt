@@ -1,0 +1,3 @@
+Browser JS assets audited: 5; Vite source entries: 26; upstream WASM source entries: 34
+guid-typescript@1.0.9: installed transitive package, not found in distributed WASM-only JavaScript provenance
+Hidden build source maps removed from staging tree. No hidden source maps distributed.
