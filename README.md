@@ -1,6 +1,8 @@
 # PawFund AI
 
-An original entry in the PetFinder.my AI Fur Good hackathon: a local-browser photo comparison and factual fundraising campaign preparation tool. The demonstration simulates payments; it never moves money or predicts donation conversion, medical need, or deservingness.
+An original prototype for the PetFinder.my AI Fur Good hackathon: a local-browser photo comparison and factual fundraising campaign preparation tool. The demonstration simulates payments; it never moves money or predicts donation conversion, medical need, or deservingness.
+
+**[Launch the live demo](https://ranjeeth11.github.io/pawfund-ai-public/)** · [Reproduce the model on Kaggle](https://www.kaggle.com/code/ranjeethnarayanasamy/pawfund-ai-reproducible-photo-engagement-model?scriptVersionId=389589038)
 
 ## What it does
 
@@ -19,6 +21,10 @@ The `docs/` directory is the prebuilt static browser demo, including the exact r
 Requires Node.js 24+ and npm. From `web/` run `npm ci`, `npm test`, `npm run build`, then `npm run preview`. This source-only build supports manual photo selection and accepts a separately obtained exact approved ONNX artifact. The runnable static demo is in `docs/`; its attributed derived model is in `docs/models/` and may be obtained separately for local source builds. See `web/licenses/MODEL_NOTICE.txt` for checksum and provenance. With a permitted local model file, `npm run stage:demo -- --model /path/to/model.onnx` creates a separate static bundle (not a deployment). Never upload competition records or images. The model is made available only with attribution and organizer permission.
 
 Python synthetic tests: `python -m pip install -e '.[dev]'` then `python -m pytest`, `python -m ruff check .`, and `python -m ruff format --check .`. These tests do not download competition data.
+
+## Automated verification
+
+36 Python and 34 frontend unit tests passed, plus 19 automated desktop/emulated-mobile browser scenarios in the original engineering validation. The published HTTPS demo was checked using two original generated photos: actual model scores 52.1 and 53.7, manual selection, poster and supporter-text download, and simulated receipt creation. This is engineering evidence, not fundraising-conversion evidence.
 
 ## License and attribution
 
