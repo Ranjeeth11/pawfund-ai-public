@@ -1,0 +1,9 @@
+record_id,duplicate_group,synthetic_target,image_path,fixture_label
+syn-001,dup-a,10.0,synthetic_rgb.png,SYNTHETIC ONLY
+syn-002,dup-a,10.0,synthetic_rgb.png,SYNTHETIC DUPLICATE
+syn-003,grp-b,25.0,synthetic_rgb.png,SYNTHETIC ONLY
+syn-004,grp-c,40.0,synthetic_rgb.png,SYNTHETIC ONLY
+syn-005,grp-d,,synthetic_rgb.png,SYNTHETIC MISSING TARGET
+syn-006,grp-e,55.0,synthetic_rgb.png,SYNTHETIC ONLY
+syn-007,grp-f,70.0,synthetic_invalid_image.bin,SYNTHETIC INVALID IMAGE PATH
+syn-008,grp-g,85.0,synthetic_rgb.png,SYNTHETIC EDGE VALUE

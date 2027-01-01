@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.25,
+  "id_column": "record_id",
+  "group_column": "duplicate_group",
+  "target_column": "synthetic_target"
+}

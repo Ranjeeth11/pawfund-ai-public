@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Private candidate parity</title></head>
+<body><h1>Private locked-model validation</h1><p>Use only generated or consented images. This test does not publish or upload files.</p>
+<label>Locked ONNX weights <input id="model" type="file" accept=".onnx"></label>
+<label>Generated JPEGs <input id="photos" type="file" multiple accept="image/jpeg"></label>
+<label>Reference tensors <input id="tensors" type="file" multiple accept=".f32"></label>
+<button id="run">Run private parity</button><pre id="result" aria-live="polite">Ready</pre>
+<script type="module" src="./candidate-browser.ts"></script></body></html>

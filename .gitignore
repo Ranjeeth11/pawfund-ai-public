@@ -1,0 +1,49 @@
+# Python environments and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Restricted or user-provided inputs and generated artifacts
+/data/
+/input/
+/inputs/
+artifacts/*
+!artifacts/.gitkeep
+notebooks/.ipynb_checkpoints/
+notebooks/**/output/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.feather
+*.tfrecord
+*.zip
+*.jpg
+*.jpeg
+*.webp
+*.heic
+
+# Local run outputs
+reports/local/
+*.log

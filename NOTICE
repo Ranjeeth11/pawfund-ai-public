@@ -1,0 +1,19 @@
+PawFund AI
+Copyright 2026 Ranjeeth Narayanasamy
+
+Original project code is provided under the Apache License, Version 2.0
+(see LICENSE), to the extent the project owner holds the applicable rights.
+Third-party components retain their respective licenses and notices.
+
+Historical Pawpularity training data credit: PetFinder.my.
+Pretrained EfficientNet-B0 checkpoint: timm/efficientnet_b0.ra_in1k,
+revision 1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a.
+See web/licenses/MODEL_NOTICE.txt for provenance and conditional derived-model
+distribution permission. Raw competition data, photographs and records are
+not licensed by this project and must not be redistributed.
+
+ONNX Runtime Web version 1.22.0: see the exact license and third-party
+notices in web/licenses/. Other dependencies retain their own terms.
+
+Apache-2.0 for the original code does not authorize distribution of
+competition data or third-party assets, or grant rights in trademarks.

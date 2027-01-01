@@ -1,0 +1,12 @@
+PawFund AI — E08B model provenance and attribution
+Model: EfficientNet-B0 frozen features + StandardScaler + Ridge, alpha 10000.
+Historical Pawpularity data credit: PetFinder.my (Kaggle PetFinder.my - AI Fur Good).
+Competition host clarification permits derived weights with attribution and no raw-data redistribution:
+https://www.kaggle.com/competitions/petfinder-ai-fur-good/discussion/772183#3575628
+Pretrained checkpoint: timm/efficientnet_b0.ra_in1k at
+https://huggingface.co/timm/efficientnet_b0.ra_in1k/tree/1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a
+The pinned checkpoint declares Apache-2.0. Apache license supplied in this directory.
+Derived model contains a fitted regression head, preprocessing manifest and exported ONNX graph.
+SHA256: 8e363b8435825592761d7418dbc5e82bd903310193c8a13d7760fd820a4e53f9
+No raw competition photos, profiles or records included.
+Derived model bytes are not part of the source snapshot. Any distribution must retain attribution and comply with the competition terms.
